@@ -1,0 +1,13 @@
+Threshold: 0.6313
+Test PR-AUC: 0.2525
+Test ROC-AUC: 0.7354
+Test F1: 0.3009
+
+              precision    recall  f1-score   support
+
+           0     0.9345    0.9101    0.9221      5470
+           1     0.2689    0.3415    0.3009       530
+
+    accuracy                         0.8598      6000
+   macro avg     0.6017    0.6258    0.6115      6000
+weighted avg     0.8757    0.8598    0.8672      6000
