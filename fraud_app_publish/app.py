@@ -9,7 +9,7 @@ from sklearn.metrics import average_precision_score, f1_score, roc_auc_score
 st.set_page_config(page_title="Fraud Detection & SHAP Monitor", layout="wide")
 st.title("AI Financial Fraud Detection Prototype")
 
-bundle = joblib.load("fraud_model_bundle.joblib")
+bundle = joblib.load("fraud_app_publish/fraud_model_bundle.joblib")
 model = bundle["model"]
 features = bundle["features"]
 default_threshold = float(bundle.get("threshold", 0.5))
