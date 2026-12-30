@@ -15,8 +15,7 @@ features = bundle["features"]
 default_threshold = float(bundle.get("threshold", 0.5))
 background = bundle["background"]
 
-df = pd.read_csv("data/transactions.csv")
-
+df = pd.read_csv("fraud_app_publish/data/transactions.csv")
 with st.sidebar:
     st.header("Decision Threshold")
     threshold = st.slider("Fraud probability cutoff", 0.05, 0.95, round(default_threshold, 2), 0.01)
